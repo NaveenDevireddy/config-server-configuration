@@ -1,0 +1,8 @@
+eureka:
+  client:
+    register-with-eureka: true   # This microservice will register itself to Eureka
+    fetch-registry: true         # This microservice will fetch registry info from Eureka
+    service-url:
+      defaultZone: ${EUREKA_SERVER_ADDRESS:http://localhost:8761/eureka}  # Eureka server URL
+  instance:
+    prefer-ip-address: true     # Register IP instead of hostname
